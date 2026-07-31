@@ -1,6 +1,7 @@
 package feature1
 
 import "fmt"
+
 func Feature1(){
-	fmt.Println("Hello, Git")
+	fmt.Println("Hello, Git1")
 }
