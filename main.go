@@ -1,17 +1,25 @@
 package main
 
 import (
-	"Studyend/feature1"
-	"Studyend/feature2"
-	simple_connection "Studyend/feature_postgres/simple_connection"
-	"Studyend/feature_postgres/simple_sql"
-	"context"
-	"fmt"
-	"time"
+	"os" /*
+		"Studyend/feature1"
+		"Studyend/feature2"
+		simple_connection "Studyend/feature_postgres/simple_connection"
+		"Studyend/feature_postgres/simple_sql"
+		"context"
+		"fmt"
+		"time"*/"fmt"
 )
 
 func main() {
-	fmt.Println("Hello, Git")
+
+	val := os.Getenv("phone")
+	if val != "" {
+		fmt.Println("val:", val)
+	} else {
+		fmt.Println("переменая пуста")
+	}
+	/*fmt.Println("Hello, Git")
 	feature1.Feature1()
 	feature2.Feature2()
 
@@ -35,7 +43,7 @@ func main() {
 		time.Now(),
 	); err != nil {
 		panic(err)
-	}*/
+	}
 
 	tasks, err := simple_sql.SelectRow(ctx, conn)
 	if err != nil {
@@ -57,7 +65,7 @@ func main() {
 			break 
 		}
 	}
-	//pp.Println(tasks)
+	pp.Println(tasks)
 
-	fmt.Println("все заебись")
+	fmt.Println("все заебись")*/
 }
